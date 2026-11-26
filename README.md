@@ -5,19 +5,18 @@
 
 🌸 Who I'm?
 
-- Devloper who is trying the best to be best 🪶
-- Interested in c++💡
+- Devloper who is trying the best to be best 
+- Interested in c++
 
-- Cybersecurity and network intelligence student at the JordaniJordanian UUniversity 🍃
--ICT 2025 student 🌸 
-- If you are passionate person and your energy is unlimited, then you are in the best place for you🪐
+- Cybersecurity and network intelligence student at the JordaniJordanian UUniversity 
+-ICT 2025 student 
+- If you are passionate person and your energy is unlimited, then you are in the best place for you
 - Lifes is beautiful ❤️
 
-## skills: 💪
+## skills: 
 - C++
 - Git & GitHub
-- Microsoft Office
-
+- CTF player
 
 ## Contact me 📜
 - Email: shahid.dev27@gmail.com
