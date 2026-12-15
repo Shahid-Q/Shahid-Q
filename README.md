@@ -25,5 +25,3 @@
 
 Bye❤️
 -->
-
-![Profile views](https://komarev.com/ghpvc/?username=Shahid-Q&color=blue&style=flat-square)
